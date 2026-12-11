@@ -1,0 +1,17 @@
+---
+title: "Práctica 3: ejercicios"
+subtitle: "Eduardo Amat Núñez"
+author: "Carlos Betancor Martín"
+---
+
+\thispagestyle{empty}
+\newpage
+\setcounter{page}{1}
+
+{{< include capitulos/nodo_sensor.qmd >}}
+
+{{< include capitulos/ej_mermaid.qmd >}}
+
+{{< include capitulos/ej_json.qmd >}}
+
+{{< include capitulos/ej_yaml.md >}}

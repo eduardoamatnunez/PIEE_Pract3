@@ -1,0 +1,41 @@
+# Ejercicios de JSON
+
+## Corrección de prueba_rf.json
+
+Al pegar el código en VS Code me salían varios errores. JSON no admite comentarios, así que quité la primera línea. También puse frecuencia_mhz entre comillas dobles, cambié las comillas simples de LoRaWAN por dobles, puse 2.15 con punto en vez de coma y quité la coma que sobraba al final de la lista. Así queda:
+
+```json
+{
+    "frecuencia_mhz": 868.1,
+    "protocolo": "LoRaWAN",
+    "ganancia_antena_dbi": 2.15,
+    "sf_permitidos": [7, 9, 12]
+}
+```
+
+## Archivo telemetria2.json
+
+Partí del JSON del capítulo y le añadí la tensión nominal, la tensión máxima, la velocidad del puerto serie y el perfil de consumo con los tres estados.
+
+```json
+{
+    "nodo_id": "NODO-TELEMETRIA-01",
+    "ubicacion": "Laboratorio de Electrónica",
+    "activo": true,
+    "bateria_v": 3.72,
+    "tension_nominal_v": 3.3,
+    "tension_max_v": 3.6,
+    "uart_baudios": 115200,
+    "perfil_consumo": [
+        {"estado": "deep_sleep", "corriente_ma": 0.015, "duracion_s": 3590},
+        {"estado": "lectura_sensores", "corriente_ma": 12, "duracion_s": 2},
+        {"estado": "transmision_rf", "corriente_ma": 120, "duracion_s": 8}
+    ],
+    "medidas": {
+        "temperatura_c": 23.4,
+        "humedad_rel": 58.1,
+        "historial_5min": [23.1, 23.2, 23.4]
+    },
+    "fallo_sensor": null
+}
+```
